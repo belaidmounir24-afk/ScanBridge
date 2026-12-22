@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --phi: 1.6180339887;
+    --phi-inv: 0.6180339887;
+    --space-unit: 16px;
+    --padding-main: calc(var(--space-unit) * var(--phi));
+    --padding-minor: calc(var(--space-unit) * var(--phi-inv));
+  }
+
+  body {
+    font-family: var(--font-body);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.modal-activation {
+  padding: var(--padding-main);
+  border-radius: calc(var(--space-unit) * var(--phi));
+  max-width: 450px;
+}
+
+h3.activation-title {
+  font-size: calc(var(--space-unit) * var(--phi));
+  margin-bottom: var(--padding-main);
+}
+
+.activation-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-unit) * var(--phi-inv));
+}
+
+.btn-primary {
+  padding: calc(var(--space-unit) * var(--phi-inv)) var(--space-unit);
+  font-weight: 600;
+  min-height: calc(var(--space-unit) * 3);
+}
+
+.secondary-actions {
+  margin-top: calc(var(--space-unit) * var(--phi));
+}
+
+/* Clean html5-qrcode video sizing */
+#qr-reader-region video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 16px;
+}
+
+#qr-reader-region {
+  border: none !important;
+}
+
+#qr-reader-region__scan_region {
+  min-height: 240px;
+}
+
+#qr-reader-region__dashboard {
+  display: none !important;
+}

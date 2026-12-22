@@ -1,0 +1,6 @@
+{
+  "name": "ScanBridge — Caisse & Douchette Mobile",
+  "description": "Transformez votre téléphone Android en lecteur QR et codes-barres relié en temps réel à votre caisse PC.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
